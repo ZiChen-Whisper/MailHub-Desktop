@@ -1,0 +1,22 @@
+.mh-rows > .mh-mail-list {
+  padding: 0;
+}
+
+.mh-mobile-bar > .mobile-avatar {
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+}
+
+.mh-accounts .disclosure__heading {
+  margin: 0;
+}
+
+.mh-accounts .mh-nav-account {
+  align-items: center;
+}
+
+.mh-identity .mh-close-navigation {
+  position: static;
+  flex: none;
+}

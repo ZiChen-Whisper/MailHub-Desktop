@@ -1,0 +1,11 @@
+/* The desktop default reveals dismiss on hover. Keyboard and touch users need the same action. */
+.toast[data-frontmost='true']:not([data-exiting='true']):focus-within .toast__close-button {
+  opacity: 1;
+  pointer-events: auto;
+}
+@media (hover: none) {
+  .toast[data-frontmost='true']:not([data-exiting='true']) .toast__close-button {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
